@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mandir Studio — Live Source Desk</title><meta name="description" content="Discover public video Pins for temples and places without an API key."><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="shell">
+  <aside class="rail"><div class="brand"><span class="brand-mark">✦</span><span>MANDIR<br><strong>STUDIO</strong></span></div><div class="rail-label">SOURCE DESK</div><nav><button class="nav active" data-view="pinterest">⌕ <span>Pinterest videos</span></button><button class="nav" data-view="saved">◈ <span>Saved research</span><span id="savedCount" class="count">0</span></button></nav><div class="rail-bottom"><span class="status-dot"></span> Live discovery<br><small>No API key needed</small></div></aside>
+  <main><header><div class="eyebrow">VIDEO RESEARCH / PUBLIC PINS</div><div class="top-right">Mandir Studio <span class="pill">LIVE SOURCE DESK</span></div></header>
+  <section class="hero"><div><div class="kicker">FIND / PREVIEW / DOWNLOAD</div><h1>Find clips.<br><em>Download directly.</em></h1><p>Search any temple, deity or place. Pull public Pinterest videos into an MP4 download without an API key.</p></div><div class="orb" aria-hidden="true"><span>ॐ</span></div></section>
+  <section class="search-card"><label for="query">TEMPLE, PLACE OR DEITY</label><div class="search-row"><input id="query" value="Kashi Vishwanath" placeholder="Try Kashi Vishwanath, Kedarnath, Jaipur…" autocomplete="off"><button id="search" class="primary">Find video Pins <span>↗</span></button></div><div class="suggestions"><span>Try</span><button data-query="Kashi Vishwanath">Kashi Vishwanath</button><button data-query="Kedarnath Temple">Kedarnath</button><button data-query="Ganga aarti Varanasi">Ganga aarti</button></div></section>
+  <section class="results-head"><div><div class="kicker" id="sectionKicker">PINTEREST DISCOVERY</div><h2 id="sectionTitle">Public video Pins</h2><p id="status" aria-live="polite">Search to see moving footage and source links.</p></div><div class="filters" id="filters"><button class="chip active" data-filter="all">All videos</button><button class="chip" data-filter="portrait">Portrait</button><button class="chip" data-filter="landscape">Landscape</button></div></section>
+  <div class="bulk-bar"><div class="bulk-left"><strong id="selectedCount">0 clips selected</strong><button id="selectVisible" class="bulk-link">Select visible</button><button id="clearSelection" class="bulk-link">Clear</button></div><button id="bulkDownload" class="bulk-download" disabled>Download selected ZIP ↓</button></div>
+  <p id="bulkStatus" class="bulk-status" aria-live="polite"></p>
+  <div id="results" class="grid"></div>
+  <footer><strong>Use clips you have rights to use.</strong> A Pin does not prove who owns its video. Direct MP4 conversion supports public video Pins up to 3 minutes; longer clips can be opened at their source. <span>Search and download use public pages without Pinterest API credentials.</span></footer>
+  </main>
+</div><script src="/app.js" defer></script>
+</body></html>
