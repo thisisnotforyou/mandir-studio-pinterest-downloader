@@ -6,6 +6,8 @@ Search public Pinterest video Pins by temple, deity, or place. Select clips and 
 
 https://turbo-emerald-ezs4jen-animationxabhi-5406.vercel.app/
 
+The production site is publicly accessible without a Vercel account. The project's **Deployment Protection → Vercel Authentication → Require Log In** setting is off. This setting is managed in Vercel and is not stored in this repository.
+
 ## Run locally
 
 Python 3.12, `uv`, and Vercel CLI are required.
